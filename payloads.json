@@ -1,0 +1,28 @@
+{
+  "name": "Chibsaabji Payloads",
+  "author": "Chibsaabji",
+  "payloads": [
+    {
+      "name": "Bar-tool-NG",
+      "author": "Chibsaabji",
+      "category": "System",
+      "version": "v0.1-NG",
+      "firmware": "1.00-14.42",
+      "description": "PS5 Backup and Restore extractor payload",
+      "url": "https://github.com/chibsaabji/Bar-tool-NG",
+      "release_url": "https://github.com/chibsaabji/Bar-tool-NG/releases",
+      "file_url": "https://github.com/chibsaabji/Bar-tool-NG/releases/download/v0.1-NG/bar-tool-ng.elf"
+    },
+    {
+      "name": "Lapy-JB-Daemon-NG",
+      "author": "Chibsaabji",
+      "category": "System",
+      "version": "v0.1-NG",
+      "firmware": "1.00-14.42",
+      "description": "Standalone homebrew jailbreak daemon",
+      "url": "https://github.com/chibsaabji/PS5-Lapy-JB-Daemon-NG",
+      "release_url": "https://github.com/chibsaabji/PS5-Lapy-JB-Daemon-NG/releases",
+      "file_url": "https://github.com/chibsaabji/PS5-Lapy-JB-Daemon-NG/releases/download/v0.1-NG/Lapy-JB-Daemon-NG.elf"
+    }
+  ]
+}
